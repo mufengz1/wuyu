@@ -6,7 +6,7 @@ function lastEdition(host,finish,trial=false){
  const el=id=>view.getElementById(id)
  const clean=v=>v.normalize('NFKC').replace(/[\s「」。、，,号日年]/g,'')
  const page=(eyebrow,title,body)=>'<section><div class="k">'+eyebrow+'</div><h2>'+title+'</h2>'+body+'</section>'
- const news=`<figure><div class="photo35"><img src="/journal/proofs1934.png" width="1536" height="1024" alt="六月十七日午后讣告盖有撤字，十八日卯时重排"><button aria-label="放大十七日校样" data-side="0"></button><button aria-label="放大十八日校样" data-side="1"></button></div><figcaption>西廊留存校样　·　轻触任一张放大</figcaption></figure>
+ const news=`<figure><div class="photo35"><img src="proofs1934.png" width="1536" height="1024" alt="六月十七日午后讣告盖有撤字，十八日卯时重排"><button aria-label="放大十七日校样" data-side="0"></button><button aria-label="放大十八日校样" data-side="1"></button></div><figcaption>西廊留存校样　·　轻触任一张放大</figcaption></figure>
  <details><summary>简体释文</summary>六月十七日　／　撤稿<br>沈砚秋先生因病于今日午后辞世。<hr>六月十八日　／　重排<br>沈砚秋先生因病于今日卯时辞世。</details>
  <details><summary>翻看十七日校样背面</summary>申时，沈宅来报丧。酉初急撤，说沈先生醒来讨水喝。次晨七时，家医确认病故，照今晨卯时重排。</details>
  <h3>排字工日记</h3><time>六月十八日　夜</time>
@@ -27,7 +27,7 @@ function lastEdition(host,finish,trial=false){
  }
  let active=d.checked?3:d.found?2:0
  const tabs=['校样与日记','报馆旧档','编辑来信','补刊清样']
- view.innerHTML=`<link rel="stylesheet" href="/journal/last34.css?v=35"><main><header><b>海岑日报</b><span>地方版　／　特稿</span></header>
+ view.innerHTML=`<link rel="stylesheet" href="last34.css?v=35"><main><header><b>海岑日报</b><span>地方版　／　特稿</span></header>
  <div class="cover"><small>旧 港 追 记　　1934 — 2027</small><h1>没有刊出的<br>那个人</h1><div>文　罗青禾　　｜　　<span id="state34">校对中</span></div></div>
  <nav>${tabs.map((s,k)=>'<button type="button" data-n="'+k+'">'+s+'</button>').join('')}</nav>
  <div id="desk"></div><footer>海岑日报社　·　数字报刊部${trial?'<button id="reset">重新试读</button>':''}</footer></main>`
@@ -67,7 +67,7 @@ function lastEdition(host,finish,trial=false){
  if(n===0){
  const modal=document.createElement('dialog')
  modal.setAttribute('aria-label','放大校样')
- modal.innerHTML='<div><button id="switch35"></button><button id="close35">关闭 ×</button></div><div class="sheet35"><img src="/journal/proofs1934.png" alt="放大校样"></div><a href="/journal/proofs1934.png" target="_blank" rel="noopener">查看完整原图 ↗</a>'
+ modal.innerHTML='<div><button id="switch35"></button><button id="close35">关闭 ×</button></div><div class="sheet35"><img src="proofs1934.png" alt="放大校样"></div><a href="proofs1934.png" target="_blank" rel="noopener">查看完整原图 ↗</a>'
  el('desk').append(modal)
  let side=0
  const show=k=>{side=k;modal.querySelector('img').style.transform=k?'translateX(-50%)':'none';el('switch35').textContent=k?'← 十七日':'十八日 →';if(!modal.open)modal.showModal()}

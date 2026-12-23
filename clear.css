@@ -69,7 +69,7 @@ body.reading.wen main article{width:100%;max-width:1300px;margin:0 auto;padding:
 .nature article .species{font:14px var(--sans);color:#1c648f}
 .nature article .lead{background:#eff7fc;border:0;padding:15px 18px;font:17px/1.75 var(--sans)}
 .social .avatar{display:inline-block;object-fit:cover;background-size:400% 400%;background-repeat:no-repeat}
-.social span.avatar{background-image:url(/portraits.png)}
+.social span.avatar{background-image:url(portraits.png)}
 .social .moment{padding-top:22px;padding-bottom:15px}
 .social .moment .avatar{top:23px}
 .social .moment>a{color:#202f42;font-weight:600}

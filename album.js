@@ -1,5 +1,5 @@
 const shots=[
- ['/shore.png','堤岸，三月'],[assets.ferry,'靠岸'],[assets.path,'北坡'],['/sea.png','海岸线'],[assets.light,'旧港灯塔'],[assets.villa,'庄园旧影'],['/shell.jpg','第九张'],[assets['00'],'沙滩']
+ ['shore.png','堤岸，三月'],[assets.ferry,'靠岸'],[assets.path,'北坡'],['sea.png','海岸线'],[assets.light,'旧港灯塔'],[assets.villa,'庄园旧影'],['shell.jpg','第九张'],[assets['00'],'沙滩']
 ]
 function albumFront(){
 return `<div class="wbar"><b>Wen Yan</b><button onclick="showPrints()">照相簿</button><button onclick="$('project').scrollIntoView()">征集信</button><button onclick="myPrint()">我的来稿</button></div>

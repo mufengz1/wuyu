@@ -59,7 +59,7 @@ function investigate33(past){
  else if(i===6){
  const dates=['2027.04.14　206','2027.04.12　201','2027.04.13　203','2027.04.14　205','2026.04.14　208']
  const roll=add('div','');roll.className='film33'
- dates.forEach((d,k)=>{let b=add('button','',roll);b.innerHTML='<img alt="走廊底片 '+(k+1)+'" src="/stills/'+k+'.webp">';b.onclick=()=>{Visit.stop();let img=printView.querySelector('img');img.src='/stills/'+k+'.webp';img.alt=d;printView.querySelector('p')?.remove();add('p','拍摄时间与门牌　'+d,printView).style.color='white';printView.showModal();if(k===4)Visit.play(2,120,()=>printView.open)}})
+ dates.forEach((d,k)=>{let b=add('button','',roll);b.innerHTML='<img alt="走廊底片 '+(k+1)+'" src="../stills/'+k+'.webp">';b.onclick=()=>{Visit.stop();let img=printView.querySelector('img');img.src='../stills/'+k+'.webp';img.alt=d;printView.querySelector('p')?.remove();add('p','拍摄时间与门牌　'+d,printView).style.color='white';printView.showModal();if(k===4)Visit.play(2,120,()=>printView.open)}})
  }
  docs.forEach(([name,body],j)=>{let d=add('details','');add('summary',name,d);add('p',body,d);if(j===0&&i!==8)d.open=true})
  if(past)return

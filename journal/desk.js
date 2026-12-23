@@ -22,7 +22,7 @@ function weavePages(chapter){
    link.href='/#now/p:'+id;link.setAttribute('aria-label','在近况看'+name+'的原帖 '+date)
    if(pic&&pic!==last){
     const img=document.createElement('img')
-    img.src=String(pic)==='2'?'/snaps/rain42.webp':pic==='shell'?'/shell.jpg':'/snaps/'+(pic==='light'?'lighthouse':pic)+'.webp'
+    img.src=String(pic)==='2'?'../snaps/rain42.webp':pic==='shell'?'../shell.jpg':'../snaps/'+(pic==='light'?'lighthouse':pic)+'.webp'
     img.alt=({light:'旧港灯塔',shell:'高峻发给女儿的贝壳',0:'陆昭的生日合照',2:'散场后的牵手照'})[pic]||'动态配图'
     post.prepend(img);last=pic
    }

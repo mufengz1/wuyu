@@ -33,7 +33,7 @@ function homeLog(){
  return '<section id="wyTrack" style="--wyRatio:'+completed/15*100+'%"><details><summary>'+tail+'　'+completed+' / 15<span>已收集资料 '+rows.length+'</span></summary>'+
  '<progress value="'+completed+'" max="15" aria-label="主线进度"></progress>'+
  (rows.length?['开篇资料','雾里搜索','庄园内部','近况长文','公众号','近况原帖','展览与底片','站外关键词'].map(s=>{let a=rows.filter(r=>r[1]===s);return a.length?'<p><small>'+s+'</small>'+a.map(r=>esc(r[0])).join('　·　')+'</p>':''}).join(''):'<p>尚未收集资料</p>')+
- '<p style="font-size:14px">换浏览器前请复制续玩码，进度只保存在当前浏览器。<br><a href="/journal/#save">复制或恢复续玩码</a></p></details>'+Casebook.story(done<3?0:done===15&&!Visit.found('evening36')&&!readLocal('wy11after',0)?14:done)+'<nav><button onclick="'+action+'">'+name+' →</button><button onclick="Visit.settings()" data-wy-setting>跳脸设置</button></nav></section>'
+ '<p style="font-size:14px">换浏览器前请复制续玩码，进度只保存在当前浏览器。<br><a href="journal/#save">复制或恢复续玩码</a></p></details>'+Casebook.story(done<3?0:done===15&&!Visit.found('evening36')&&!readLocal('wy11after',0)?14:done)+'<nav><button onclick="'+action+'">'+name+' →</button><button onclick="Visit.settings()" data-wy-setting>跳脸设置</button></nav></section>'
 }
 function updateHome(){
  const log=$('wyTrack')

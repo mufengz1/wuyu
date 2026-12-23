@@ -35,7 +35,7 @@ const Visit=(()=>{
  }
  function load(n){
   if(!enabled()||read(seen+n))return
-  if(!cache[n]){let img=new Image();img.alt='';img.src='/stills/'+files[n]+'.webp';cache[n]=img}
+  if(!cache[n]){let img=new Image();img.alt='';img.src='stills/'+files[n]+'.webp';cache[n]=img}
   return cache[n]
  }
  async function play(n,delay,ok){
@@ -109,11 +109,11 @@ const Casebook=(()=>{
   if(!hit){msg('这条动态无法核对当前记录。');return}
   if(Visit.found(key(hit))){msg('原帖已经收好。');return}
   if(hit[1]==='林小舟'&&!Visit.found('reply33')){msg('原帖有一条更正，展开评论里的引用后可一并收录。');return}
-  Visit.mark(key(hit));location.assign('/journal/#statements')
+  Visit.mark(key(hit));location.assign('journal/#statements')
  }
  function prompt(n){
   const r=current(n)
-  return r&&Visit.found('question'+n)?'<aside class="wySource"><small>近况 · 同行记录</small><p>'+questions(n)+'</p><a href="/journal/">返回长文</a></aside>':''
+  return r&&Visit.found('question'+n)?'<aside class="wySource"><small>近况 · 同行记录</small><p>'+questions(n)+'</p><a href="journal/">返回长文</a></aside>':''
  }
  function render(n,block){
   const r=current(n),old=saved(n)
@@ -137,7 +137,7 @@ const series31={
 function profile31(id,n){
  return Object.entries(series31).reverse().map(([k,[j,name,t,title,body,ps]])=>{
  if(j!==id||n<+k||(n===+k&&(+k===8&&!Visit.found('db48')&&!readLocal('rte11',{}).trail?.includes(48))))return ''
- return '<section class="moment"><strong>'+name+'</strong><time>2027-'+t+' · 仅同行人可见</time><h3>'+title+'</h3><p style="white-space:pre-line">'+body+'</p><p>'+ps+'</p><button class="outline" onclick="Visit.mark(\'read31_'+k+'\');location.assign(\'/journal/?post='+k+'\')">'+(n>+k?'重读附件':'展开原帖附件')+'</button></section>'
+ return '<section class="moment"><strong>'+name+'</strong><time>2027-'+t+' · 仅同行人可见</time><h3>'+title+'</h3><p style="white-space:pre-line">'+body+'</p><p>'+ps+'</p><button class="outline" onclick="Visit.mark(\'read31_'+k+'\');location.assign(\'journal/?post='+k+'\')">'+(n>+k?'重读附件':'展开原帖附件')+'</button></section>'
  }).join('')
 }
 function exhibit31(){
@@ -146,8 +146,8 @@ function exhibit31(){
  const wrap=document.createElement('section')
  host.before(wrap)
  wrap.style.cssText='margin:24px 0;padding:20px;border:1px solid #c9d7e1;color:#17374f'
- wrap.innerHTML=`<small>海岑自然馆　／　馆藏借展</small><h2>海边捡来的房子</h2><img src="/shell.jpg" alt="高峻拍下的借展螺壳" style="max-width:100%"><details><summary>采集记录 · 空螺壳</summary><p>旧渔港防波堤内侧。高峻借给春季自然课的教具，壳内留着蓝色的「小高」两字。归还前由叶蓁代收。</p><p>教学组借展单　海岸课堂</p></details><details><summary>四月巡展 · 查询运送回执</summary><form><input aria-label="借展单上的项目名称" style="padding:10px;max-width:100%" placeholder="借展项目名称" required><button>查回执</button></form><p role="status"></p></details>`
+ wrap.innerHTML=`<small>海岑自然馆　／　馆藏借展</small><h2>海边捡来的房子</h2><img src="shell.jpg" alt="高峻拍下的借展螺壳" style="max-width:100%"><details><summary>采集记录 · 空螺壳</summary><p>旧渔港防波堤内侧。高峻借给春季自然课的教具，壳内留着蓝色的「小高」两字。归还前由叶蓁代收。</p><p>教学组借展单　海岸课堂</p></details><details><summary>四月巡展 · 查询运送回执</summary><form><input aria-label="借展单上的项目名称" style="padding:10px;max-width:100%" placeholder="借展项目名称" required><button>查回执</button></form><p role="status"></p></details>`
  wrap.querySelector('form').onsubmit=e=>{e.preventDefault();let ok=e.target.elements[0].value.replace(/[「」《》\s]/g,'').includes('海岸课堂')
  if(ok)Visit.mark('shell31')
- wrap.querySelector('[role=status]').innerHTML=ok?'4 月 14 日　16:40　北坡庄园 · 后门。随车附带程野底片一袋。庄园内部按交接地点查收。<br><a href="/journal/?post=6">返回程野的原帖</a>':'未找到该项目，请核对采集记录。'}
+ wrap.querySelector('[role=status]').innerHTML=ok?'4 月 14 日　16:40　北坡庄园 · 后门。随车附带程野底片一袋。庄园内部按交接地点查收。<br><a href="journal/?post=6">返回程野的原帖</a>':'未找到该项目，请核对采集记录。'}
 }

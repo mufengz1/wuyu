@@ -47,7 +47,7 @@ const license='<a href="https://incompetech.com/" target="_blank" rel="noopener"
 const host=document.getElementById('cinema'), root=host.attachShadow({mode:'open'}), get=id=>root.getElementById(id)
 const transcript=document.getElementById('text37')
 transcript.innerHTML='《请到中间来》　陆昭<br><br>'+scenes.map((s,i)=>(i===cut?'<br>另一座城市<br><br>':'')+s[1]).join('<br>')+'<br><br>'+scenes.filter(s=>s[3]).map(s=>s[3].replaceAll('｜','　').replaceAll('\n','<br>')).join('<br>')+'<br><br>新闻与案例原文<br>'+scenes.filter(s=>s[5]).map(s=>'<a href="'+s[5][2]+'" target="_blank" rel="noopener">'+s[1]+'　'+s[5][1]+'</a>').join('<br>')+'<br>截图仅节选标题，版权归原发布方。散场后的牵手照为虚构场景生成配图。<br><br>谢幕曲使用原曲乐段复奏及交叉淡化剪辑。<br>'+license+'<br><br>'
-root.innerHTML=`<link rel="stylesheet" href="/journal/roll37.css?v=42"><audio preload="none" src="/journal/deeper38.mp3"></audio>
+root.innerHTML=`<link rel="stylesheet" href="roll37.css?v=42"><audio preload="none" src="deeper38.mp3"></audio>
 <main tabindex="-1"><section><div id="left"><div id="pic"></div><div id="words"></div></div><aside></aside></section>
 <div id="note" role="status"></div>
 <footer><input id="bar" type="range" min="0" max="261" step=".1" value="0" aria-label="谢幕进度">
@@ -73,7 +73,7 @@ function warm41(){
    label.textContent='阅读原文 ↗';a.append(img,label);asset.node=a
   }
   const loaded=new Promise(resolve=>{img.onload=img.onerror=resolve})
-  img.src=report?'/journal/'+report[0]+'.jpg':'/snaps/'+(key===2?'rain42':key)+'.webp'
+  img.src=report?'./'+report[0]+'.jpg':'../snaps/'+(key===2?'rain42':key)+'.webp'
   asset.promise=Promise.race([loaded.then(async()=>{
    if(img.naturalWidth&&img.decode)await img.decode().catch(()=>{})
   }),new Promise(resolve=>setTimeout(resolve,12000))]).then(()=>{

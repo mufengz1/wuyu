@@ -12,10 +12,10 @@ function manor36(view,finish,trial=false){
  ['送餐底单','四月十二、十三日 · 退换菜后','客桌两夜都多了汤和梨。周伯衡在工桌吃饭，两晚都不困。','十二日　甲车送客桌，交餐 D4。\n十三日　乙车送客桌，交餐 D4。\n\n厨房只留了这两联。没有留样化验报告。'],
  ['目击记录','四月十五日 · 主厅','马天宇　「我站在门外，他从我身边挤过去。那件蓝雨衣右边被撕了个口子。程野站里面，拍的是另一边。」','程野的连拍从来人进门一直拍到钱滚进桌下。第一张拍到正脸。吴长根和罗青禾分别看过照片，认出的都是在联络点签 C7 的船工。']
  ]
- view.innerHTML=`<link rel="stylesheet" href="/journal/hall36.css?v=36"><main>
+ view.innerHTML=`<link rel="stylesheet" href="hall36.css?v=36"><main>
  <header><b>沈家庄园</b><span>内务档案　/　临时调阅</span></header>
  <section><small>温言　　04.15　21:46　　未发出</small><h1>陆昭，帮我核一下。</h1><p>我把三本簿子摊在床上，刚对到最后一行。门外有人说，接人的回来了。</p><p>你帮我看一眼，来接韩默他们的那个人，钥匙是哪儿来的？</p>
- <div class="photo"><button id="zoom" aria-label="放大主厅原图"><img src="/journal/hall36.png" alt="主厅桌下，一截蓝布和一枚系暗红绳的缺口铜钱，绳结穿着白珠。"></button></div>
+ <div class="photo"><button id="zoom" aria-label="放大主厅原图"><img src="hall36.png" alt="主厅桌下，一截蓝布和一枚系暗红绳的缺口铜钱，绳结穿着白珠。"></button></div>
  <small>程野后来补入　／　主厅连拍 · 末张</small>
  <p class="note">陆昭　「我扯住那一截衣角时，钱就掉在桌子底下。温言的红笔还搁在上面。」</p>
  <h2>同袋原件</h2><div id="rows"></div>
@@ -23,8 +23,8 @@ function manor36(view,finish,trial=false){
  <label>联络点接应人 · 主厅袭击者<input id="runner" autocomplete="off" maxlength="20"></label>
  <label>领出副匙并经手两晚客餐的人<input id="helper" autocomplete="off" maxlength="20"></label>
  <button class="primary">核对登记并交回底稿　→</button><output id="status" role="status"></output></form>
- <footer>${trial?'<a href="/journal/proof.html">从报馆开始试读</a>　<button id="reset">清空本次试填</button>':'庄园管理处　／　留存副本'}</footer></section>
- <dialog id="big"><button id="close">关闭　×</button><div><img src="/journal/hall36.png" alt="主厅现场原图"></div><a href="/journal/hall36.png" target="_blank" rel="noopener">查看原文件 ↗</a></dialog></main>`
+ <footer>${trial?'<a href="proof.html">从报馆开始试读</a>　<button id="reset">清空本次试填</button>':'庄园管理处　／　留存副本'}</footer></section>
+ <dialog id="big"><button id="close">关闭　×</button><div><img src="hall36.png" alt="主厅现场原图"></div><a href="hall36.png" target="_blank" rel="noopener">查看原文件 ↗</a></dialog></main>`
  $('rows').innerHTML=files.map(([name,desc,a,b])=>'<details><summary>'+name+'</summary><small>'+desc+'</small><p>'+a+'</p><p>'+b+'</p></details>').join('')
  $('zoom').onclick=()=>{$('big').showModal();let pane=$('big').querySelector('div');pane.scrollLeft=(pane.scrollWidth-pane.clientWidth)*.59;pane.scrollTop=pane.scrollHeight}
  $('close').onclick=()=>$('big').close()
@@ -53,7 +53,7 @@ function bindBook36(host,notes,frames,images,closing,watched){
  let pos=bookReady36()?4:0
  function turn(){
  const last=pos===4
- view.innerHTML=`<link rel="stylesheet" href="/journal/hall36.css?v=36"><div class="album"><div class="paper">${last?'<div class="empty" aria-label="温言留下的空白页"></div>':'<img alt="'+frames[pos][1]+'" src="'+images[frames[pos][0]]+'"><p>'+notes[pos]+'</p>'}<small>${last?'16':String(12+pos)}</small></div>
+ view.innerHTML=`<link rel="stylesheet" href="hall36.css?v=36"><div class="album"><div class="paper">${last?'<div class="empty" aria-label="温言留下的空白页"></div>':'<img alt="'+frames[pos][1]+'" src="'+images[frames[pos][0]]+'"><p>'+notes[pos]+'</p>'}<small>${last?'16':String(12+pos)}</small></div>
  <div class="turn"><button id="prev" ${pos===0?'disabled':''}>← 上一页</button><span>请到中间来</span><button id="next" ${last?'disabled':''}>下一页 →</button></div>
  ${last?'<aside><small>温言　·　3 月 28 日的近况</small><p>第十六页给我留着啊，等样书到了，我抱着书拍一张。这次让陆昭拍。</p></aside><p class="closing"></p>':''}</div>`
  if(last){

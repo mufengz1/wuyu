@@ -20,7 +20,7 @@ function bulletin24(){
  <small>本报记者　罗青禾　　${reportNo}</small>
  <p>海岑日报讯　记者今日晚间获悉，4月12日至16日，雾雨岛沈家庄园及旧渔港一带发生重大刑事案件，造成五人死亡。警方已控制一名犯罪嫌疑人，另有一人正在接受调查。</p>
  <p>截至发稿时，岛上滞留的游客已陆续离岛。案件仍在进一步侦办中。</p>
- <figure><div><img src="/manor.png" alt="案发前庄园外景"><span>沈家庄园　／　西廊<br>春季摄影征集展<br>《出发之前》</span></div><figcaption>资料图　四月上旬，庄园门口的展牌。</figcaption></figure>
+ <figure><div><img src="manor.png" alt="案发前庄园外景"><span>沈家庄园　／　西廊<br>春季摄影征集展<br>《出发之前》</span></div><figcaption>资料图　四月上旬，庄园门口的展牌。</figcaption></figure>
  <p>记者向主办方核实，展览已暂停接待。参展者可通过沈家庄园官网的西廊摄影展查阅存档。</p>
  <small>海岑日报数字报刊部　·　虚构作品内刊</small><br><button onclick="go('home')">返回雾里搜索 ↗</button></div>`
  window.scrollTo(0,0)

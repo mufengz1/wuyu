@@ -63,7 +63,7 @@ function feed(key){
  }else if(postId>=0)out+='<div class="sn">动态详情<a href="#now">返回广场</a></div>'
  else out+='<div class="switch9"><a href="#now" aria-current="'+!following+'">广场</a><a href="#now/friends" aria-current="'+following+'">关注</a></div>'
  out+=prompt+posts24(i,q)+profile31(i,Math.max(progress,state.inn?3:0))
- if(i===0&&Visit.found('west07'))out+='<section class="moment"><strong>温言</strong><time>04-12　07:58</time><p>又拍歪了。底下那截我给你裁了，赶紧删一下原帖。</p><blockquote>陆昭　·　原动态已删除</blockquote><button onclick="original33()" style="padding:0;width:100%"><img src="/snaps/9.webp" style="width:100%;max-height:155px;object-fit:cover" alt="登船照"><br>查看原图</button></section>'
+ if(i===0&&Visit.found('west07'))out+='<section class="moment"><strong>温言</strong><time>04-12　07:58</time><p>又拍歪了。底下那截我给你裁了，赶紧删一下原帖。</p><blockquote>陆昭　·　原动态已删除</blockquote><button onclick="original33()" style="padding:0;width:100%"><img src="snaps/9.webp" style="width:100%;max-height:155px;object-fit:cover" alt="登船照"><br>查看原图</button></section>'
  if(i===2)out+=pinned23()
  let count=0
  timeline.forEach(k=>{
@@ -73,7 +73,7 @@ function feed(key){
  count++
  const a=people.findIndex(p=>p[0]===who)
  const comments33=j===19&&date==='04-14 16:36'&&prompt?'<details><summary>评论 · 含已删除回复</summary><p>苏晴　那也是我听别人说的。</p><details ontoggle="if(this.open)Visit.mark(&quot;reply33&quot;)"><summary>展开引用的原评论</summary><p>原评论已删除　「村长来接走的吧？」</p><p>林小舟　我只看见蓝雨衣，别把村长两个字记在我这儿。</p></details></details>':''
- out+='<div class="moment">'+profileLink(j,avatar(j)+people[j][1])+'<time>2027-'+date+'</time><p>'+body+'</p>'+(pic?'<button class="image9" onclick="zoomPhoto(this)"><img src="'+(String(pic)==='2'?'/snaps/rain42.webp':pic==='shell'?'/shell.jpg':assets[pic]||'/snaps/'+pic+'.webp')+'" alt="'+(photoNames[pic]||'随手拍')+'"></button>':'')+(who?'<div class="reply" id="reply'+k+'">'+profileLink(a,people[a][1])+'：'+reply+'</div>':'')+comments33+(prompt?'<button class="wyFile" onclick="Casebook.attach('+k+')">收录原帖 ↗</button>':'')+'<div class="actions9"><button class="like" aria-label="喜欢" aria-pressed="'+!!state.hearts?.[k]+'" onclick="heart(this,'+k+')">'+likeLabel(k)+'</button>'+(who?'<button aria-label="展开或收起评论" onclick="let r=$(\'reply'+k+'\');r.hidden=!r.hidden">'+mini('comment')+'1</button>':'')+'<button aria-label="分享动态" onclick="sharePost('+k+')">'+mini('share')+'</button></div></div>'
+ out+='<div class="moment">'+profileLink(j,avatar(j)+people[j][1])+'<time>2027-'+date+'</time><p>'+body+'</p>'+(pic?'<button class="image9" onclick="zoomPhoto(this)"><img src="'+(String(pic)==='2'?'snaps/rain42.webp':pic==='shell'?'shell.jpg':assets[pic]||'snaps/'+pic+'.webp')+'" alt="'+(photoNames[pic]||'随手拍')+'"></button>':'')+(who?'<div class="reply" id="reply'+k+'">'+profileLink(a,people[a][1])+'：'+reply+'</div>':'')+comments33+(prompt?'<button class="wyFile" onclick="Casebook.attach('+k+')">收录原帖 ↗</button>':'')+'<div class="actions9"><button class="like" aria-label="喜欢" aria-pressed="'+!!state.hearts?.[k]+'" onclick="heart(this,'+k+')">'+likeLabel(k)+'</button>'+(who?'<button aria-label="展开或收起评论" onclick="let r=$(\'reply'+k+'\');r.hidden=!r.hidden">'+mini('comment')+'1</button>':'')+'<button aria-label="分享动态" onclick="sharePost('+k+')">'+mini('share')+'</button></div></div>'
  })
  if(!count&&!(i===11&&unlocked))out+='<p class="sn">'+(following?'关注的人发布的动态会出现在这里。':'动态不存在。')+'</p>'
  }

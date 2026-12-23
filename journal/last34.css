@@ -3,7 +3,7 @@
 header,footer{padding:14px 6%;font-size:12px;letter-spacing:.09em}header b{font:900 23px var(--serif);letter-spacing:.12em}header b:before{content:"";display:inline-block;width:5px;height:20px;background:var(--red);margin-right:10px;vertical-align:-2px}
 .cover{position:relative;isolation:isolate;padding:clamp(26px,6vw,50px) 7%;color:white;background:#122b45}
 .cover:before,.cover:after{position:absolute;content:"";inset:0;z-index:-1}
-.cover:before{background:url('/snaps/lighthouse.webp') center 49%/cover;filter:grayscale(100%);opacity:.9}
+.cover:before{background:url('../snaps/lighthouse.webp') center 49%/cover;filter:grayscale(100%);opacity:.9}
 .cover:after{background:linear-gradient(90deg,#0a1e33ed,#15344c85 56%,#142e3f15),linear-gradient(0deg,#071d3580,transparent)}
 .cover div,.cover small{font-size:12px;letter-spacing:.13em}
 h1{margin:24px 0;font:600 clamp(36px,6vw,57px)/1.3 var(--serif);letter-spacing:.08em}
