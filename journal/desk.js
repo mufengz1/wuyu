@@ -19,7 +19,7 @@ function weavePages(chapter){
    const [,when,copy,who,reply,pic]=posts[id]
    const post=line('div','')
    const link=line('a',name+'　'+when+'　↗',post)
-   link.href='/#now/p:'+id;link.setAttribute('aria-label','在近况看'+name+'的原帖 '+date)
+   link.href='../#now/p:'+id;link.setAttribute('aria-label','在近况看'+name+'的原帖 '+date)
    if(pic&&pic!==last){
     const img=document.createElement('img')
     img.src=String(pic)==='2'?'../snaps/rain42.webp':pic==='shell'?'../shell.jpg':'../snaps/'+(pic==='light'?'lighthouse':pic)+'.webp'
@@ -79,9 +79,9 @@ function card31(n,why){
  const [j,who,time,title,copy,ps]=series31[n]
  if(why==='post'){
  $('body').textContent='陆昭转发了'+who+'的近况。'
- box.innerHTML='<small>'+time+'　·　仅同行人可见</small><h3>'+title+'</h3><a href="/#now/'+j+'">在'+who+'的主页展开原帖附件</a>';return
+ box.innerHTML='<small>'+time+'　·　仅同行人可见</small><h3>'+title+'</h3><a href="../#now/'+j+'">在'+who+'的主页展开原帖附件</a>';return
  }
  if(why==='shell'){
- box.innerHTML='<h3>'+title+'</h3><p>'+copy+'</p><p>'+ps+'</p><a href="/#home">前往雾里搜索</a>';return
+ box.innerHTML='<h3>'+title+'</h3><p>'+copy+'</p><p>'+ps+'</p><a href="../#home">前往雾里搜索</a>';return
  }
 }

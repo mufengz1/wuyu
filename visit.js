@@ -119,7 +119,7 @@ const Casebook=(()=>{
   const r=current(n),old=saved(n)
   block.hidden=!r&&!old.length
   if(r)Visit.mark('question'+n)
-  block.innerHTML=old.map(a=>'<p><small>近况 · '+a[1]+'　'+a[2]+'</small>'+extracts[a[1]]+'<br>'+a[4]+'</p>').join('')+(r?'<p>'+questions(n)+'</p><a href="/#now/find">近况　／　查看动态 ↗</a>':'')
+  block.innerHTML=old.map(a=>'<p><small>近况 · '+a[1]+'　'+a[2]+'</small>'+extracts[a[1]]+'<br>'+a[4]+'</p>').join('')+(r?'<p>'+questions(n)+'</p><a href="./#now/find">近况　／　查看动态 ↗</a>':'')
  }
  function story(n){
   return n?'<details class="wyStory"><summary>案情回顾　·　'+n+' 条</summary>'+events.slice(0,n).map(([date,t],j)=>'<p><small>'+date+'</small>'+t+'</p>').reverse().join('')+'</details>':''

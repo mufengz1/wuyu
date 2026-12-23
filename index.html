@@ -297,7 +297,7 @@ function pressItem(i){
  }
  if(i===25)Visit.play(0,360,()=>box.open&&box.querySelector('h2')?.textContent===item[1])
 
- pop(item[1],'<article style="white-space:pre-wrap;line-height:2">'+esc(item[3])+'</article>'+(state.inn?'<button class="outline" onclick="location.assign(&quot;/journal/?clip='+i+'&quot;)">'+(auto?'已收录 · 回长文':'收录剪报')+'</button>':''))
+ pop(item[1],'<article style="white-space:pre-wrap;line-height:2">'+esc(item[3])+'</article>'+(state.inn?'<button class="outline" onclick="location.assign(&quot;journal/?clip='+i+'&quot;)">'+(auto?'已收录 · 回长文':'收录剪报')+'</button>':''))
 }
 function render(){Visit.stop();box.close();refreshJourney();tools();let [page,a,b,c]=location.hash.slice(1).split('/'),doc=page==='doc'&&!!docs[Number(a)],home=page!=='s'&&!doc;mode=Number(doc?b:a)||0;if(![0,1,2].includes(mode))mode=0;try{query=decodeURIComponent((doc?c:b)||'').slice(0,100)}catch{query=''}
 delete document.body.dataset.doc;document.body.className=home?'home':doc&&a==='2'?'manor':''
