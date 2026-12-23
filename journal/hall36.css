@@ -1,0 +1,22 @@
+:host{display:block;background:#fff;color:#1a2534;font:16px/1.85 system-ui,sans-serif;white-space:normal;letter-spacing:0;text-align:left}
+*{box-sizing:border-box}
+header,.turn,footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+header{background:#172634;color:white;padding:18px 6%}
+header b{font:600 20px serif;letter-spacing:.16em}header span,small,footer,.turn{font:13px/1.7 system-ui;color:#526478}
+header span{color:#dce6ee}
+section{margin:0 auto;max-width:690px;padding:32px 6%}
+h1,h2,.note,.album p{font-family:"Songti SC",STSong,serif}h1{font-size:clamp(23px,5vw,33px);margin:10px 0}h2{font-size:22px;margin:32px 0 12px}
+p{margin:12px 0;white-space:pre-line}button{border:0;cursor:pointer;background:none;color:inherit;font:inherit;padding:0}
+#zoom,img{display:block;width:100%}#zoom{cursor:zoom-in}
+.photo{margin:22px 0 4px}.note{font-size:17px;border-left:2px solid #a64040;padding-left:16px}
+details{border-top:1px solid #ced4db}details:last-child{border-bottom:1px solid #ced4db}
+summary{padding:14px 0;cursor:pointer;font-weight:500;color:#203e59}
+summary::marker{color:#677f93}details p{font-size:15px}
+label{display:block;font-size:14px;margin:18px 0}input{display:block;border:1px solid #afbbc6;background:white;width:100%;padding:13px;margin-top:5px;border-radius:0;font:17px system-ui;color:#14283a}
+.primary{background:#192e42;color:white;width:100%;padding:13px}output{display:block;color:#a43237;margin:12px 0}footer{border-top:1px solid #cfd6dc;padding-top:16px;margin-top:30px}a{color:inherit}
+dialog{border:none;margin:auto;padding:0;background:#111b25;color:white;max-width:96vw;max-height:95dvh}
+dialog::backdrop{background:#07141fd9}dialog div{overflow:auto;max-height:71dvh}dialog img{width:max(850px,87vw)}dialog button,dialog a{padding:12px 16px;display:block}
+.album{margin:25px 0}.paper{border:1px solid #d7dce0;padding:6% 7% 3%;box-shadow:inset 8px 0 18px #2337470d,1px 6px 15px #0001;min-height:340px;display:flex;flex-direction:column;justify-content:space-between}
+.paper img{object-fit:cover;aspect-ratio:1.6}.paper small{text-align:center;font:14px Georgia;color:#737983}.empty{min-height:290px}
+.turn{padding:15px 0}.turn button{font-size:15px;min-height:44px}.turn button:disabled{opacity:.25}
+aside{border-top:1px solid #ccd7df;padding:20px 0 10px}.closing{line-height:2.15}

@@ -1,0 +1,69 @@
+#fx .evidence{margin:1.3rem 0;padding:14px 0;border-block:1px solid #b4c3cf;color:#192c40;text-align:left;line-height:1.65}
+#fx .evidence h3{font:600 16px/1.6 system-ui;margin:0 0 14px}
+#fx .evidence div{display:flex;gap:5px;flex-wrap:wrap;margin:12px 0}
+#fx .evidence small{display:block;flex:0 0 100%;font:14px/1.8 system-ui;color:#445b71}
+#fx .evidence button{flex:1 0 auto;min-width:32px;min-height:44px;padding:5px 4px;margin:0;background:#fff;color:#233b50;border:1px solid #b8c6d1;font:15px/1.5 system-ui;white-space:pre-line;border-radius:3px}
+#fx .evidence button[aria-pressed=true]{color:white;background:#234866;border-color:#234866;text-decoration:underline;text-underline-offset:4px}
+#fx .evidence output{display:block;min-height:34px;letter-spacing:.2em;text-align:center;font-size:20px}
+#fx .evidence details{margin-top:6px}
+#fx .evidence p,.returnSlip p{white-space:pre-wrap}
+body[data-stage="3"] #fx .evidence button{flex:1 1 15%;min-width:0;font-size:clamp(11px,3.3vw,16px)}
+body[data-stage="4"] #fx .evidence button,body[data-stage="7"] #fx .evidence button{flex-basis:45%}
+body[data-stage="13"] #fx .evidence button{flex-basis:100%}
+#fx [hidden],#form[hidden],#answer[hidden]{display:none!important}
+#fx summary,.returnSlip summary{cursor:pointer;padding-block:10px}
+#fx .returnSlip{background:#eef3f8;color:#1b344b;padding:0 15px;margin:1em 0;text-align:left}
+#fx .returnSlip p{padding-bottom:12px}
+#fx .evidence .slip{border-block:1px dashed #8295ac;padding:12px 0}
+body[data-stage="3"] #fx .evidence div:not(.slip) button{flex:1 0 42%;font-size:15px}
+#fx .evidence details{padding:12px;background:#f6f8fa;color:#243751}
+#fx .evidence .counter{display:block;background:#203b57;color:#fff;padding:14px 10px;text-align:center;text-decoration:none}
+#fx .evidence .counter:after{content:"　↗"}
+#fx input[type=range]{display:block;width:100%;min-height:44px;margin:10px auto;accent-color:#324764}
+#fx .returnSlip{padding-bottom:12px}
+#fx .contact{display:grid;grid-template-columns:repeat(6,1fr);background:#1b293c;color:#9facbf;padding:7px 0;text-align:center;font:18px/2 serif;margin-top:10px}
+#fx .contact .lit{background:#fff;color:#151f2f}
+#fx .returnSlip output{display:block;text-align:center;letter-spacing:.2em}
+#fx .sleeve{padding:12px 0;background:repeating-linear-gradient(#fff 0 34px,#d8e1ee 34px 35px);border:1px solid #d6dfeb;text-align:center}
+#fx .sleeve p{white-space:pre-line;line-height:35px;margin:0 0 10px;font-family:serif;text-align:center}
+#fx .sleeve.fold p{margin:auto;border-inline:1px dashed #6d7e94;width:3em;color:#842336}
+#fx .overlay{overflow:hidden;background:#f6f9ff;border:1px solid #adbccf}
+#fx .evidence .overlay div{margin:0;display:grid;grid-template-columns:34% repeat(3,22%);text-align:center;gap:0;line-height:42px}
+#fx .overlay b:first-child{color:#9d3038;font-size:22px}
+#fx .overlay .inkSheet{transform:translateX(var(--offset));margin-top:-42px!important;background:#557ec211;color:#234c82}
+#fx .overlay .inkSheet b:first-child{color:#214a88}
+#fx .overlay .inkSheet small{line-height:42px;font-size:13px}
+#fx .evidence button:disabled{opacity:.5}
+#fx .evidence output[hidden]{display:none!important}
+#fx .evidence button:focus-visible,#fx .counter:focus-visible{outline:3px solid #748ab2}
+#brief{margin:20px 0;padding:12px 0;border-block:1px solid #bacad7;text-align:left;color:#1a2b42}
+#brief label{display:block;margin:1.2em 0;line-height:1.7}
+#brief select,#brief input{display:block;width:100%;max-width:100%;min-width:0;min-height:46px;font:16px system-ui;color:#142944;background:#fff;border:1px solid #adbccd;margin:6px 0;padding:6px}
+#brief[hidden],#fx .overlay[hidden],#fx .sleeve [hidden]{display:none!important}
+#save{font:15px/1.7 monospace}
+#fx .sleeve small{display:block}
+#fx .sleeve button{padding:8px;min-height:44px;margin:3px}
+#fx .evidence .overlay .inkSheet{transition:transform .15s}
+body #body{white-space:pre-line}
+#body .leaf{white-space:normal;letter-spacing:normal;margin:1.35em 0 1.65em;padding:0;text-align:left}
+#body .leaf div{display:flow-root;border-top:1px solid #c8d2dc;padding:14px 0;font:15px/1.74 system-ui;color:#1e3041}
+#body .leaf a{display:block;width:fit-content;color:#345976;font:600 13px/1.8 system-ui;margin:0 0 6px;text-decoration:none}
+#body .leaf a:hover{text-decoration:underline}
+#body .leaf img{width:min(27%,120px);float:right;aspect-ratio:1;object-fit:cover;margin:4px 0 8px 14px}
+#body .leaf small{display:block;margin-top:6px;font:14px/1.6 system-ui;color:#48627a}
+#body .leaf em{display:block;border-left:2px solid #8098ad;padding:0 0 0 15px;font:16px/1.98 var(--ser,serif);color:#324a61}
+#brief .proofread{margin:1.5em 0 2em;border-block:2px solid #25374b;padding:0 0 16px;color:#182a40;text-align:left;white-space:normal}
+#brief .proofread strong{display:block;font:600 15px/2 system-ui;letter-spacing:.1em;margin-top:12px;border-bottom:1px solid #ccd5dd}
+#brief .proofread button{display:block;white-space:normal;text-align:left;background:transparent;color:inherit;border:0;margin:0;width:100%;padding:7px 0;min-height:44px;font:16px/1.9 var(--ser,serif);box-shadow:none;letter-spacing:0}
+#brief .proofread button[aria-pressed=true]{color:#922b40;text-decoration:line-through 2px;background:#fceef1}
+#brief .proofread output{color:#922b40;display:block}
+#fx .ledger23 section{display:grid;gap:0;border-block:2px solid #33465c;margin:1em 0}
+#fx .ledger23 section label,#fx .ledger23 section button{display:grid;align-items:center;gap:3px 12px;grid-template-columns:1fr 6.4em;width:100%;padding:12px 2px;border:0;border-bottom:1px solid #c8d3db;text-align:left;background:transparent;font:15px/1.65 system-ui}
+#fx .ledger23 section button{grid-template-columns:4em auto}
+#fx .ledger23 section button[aria-pressed=true]{background:#e6eff6;color:#1b3955;text-decoration:none}
+#fx .ledger23 section span{font-size:14px}
+#fx .ledger23 label select{grid-row:1/3;grid-column:2;margin:0;width:100%;padding:6px;min-height:44px;background:white;color:#173554;border:1px solid #97aabe;font:16px system-ui}
+body[data-stage] #fx .ledger23 div button{flex:1 1 29%;font:15px system-ui}
+#fx .ledger23 button:disabled{opacity:.6}
+#fx .ledger23 details p{font:15px/1.8 system-ui;background:#f0f4f8;padding:12px}
+#fx .ledger23 output{letter-spacing:.03em;font-size:16px}

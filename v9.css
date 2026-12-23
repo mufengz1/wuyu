@@ -1,0 +1,103 @@
+[hidden]{display:none!important}
+body.home:after{display:none}
+body.home:before{inset:auto 0 0;height:min(57svh,118vw);background:url(/light.png) center bottom / 100% 100% no-repeat;filter:none;mask-image:none;-webkit-mask-image:none}
+body.home footer{color:#233655;background:#ffffffb5;min-height:46px;padding-block:10px}
+body.home header{padding:10px 5%;justify-content:flex-end}
+.home #tools{gap:5px}.home #tools button{display:flex;justify-content:center;min-width:40px;color:#101e39}
+.home #tools button span,.home main .tabs svg{display:none}
+.home #tools button svg{width:23px;height:23px;stroke-width:1.5}
+.home #tools button.unread:after{top:6px;left:auto;right:3px;background:#245eff}
+.home #tools button[aria-label="陆昭的手记"]{display:flex}
+body.home main{margin:clamp(65px,calc(26svh - 58px),212px) auto 120px;width:min(89%,656px)}
+.home main .word{display:flex;align-items:center;justify-content:center;gap:14px;color:#10141b;font:700 clamp(30px,9.7vw,52px)/1.3 var(--sans);letter-spacing:.015em;margin-bottom:clamp(30px,6svh,65px)}
+.sun{color:#103fd9;width:1.77em;height:1.77em}
+.home main .tabs{justify-content:center;gap:clamp(29px,8vw,48px);margin:0 0 14px}
+.home main .tabs button{font:500 17px/1.6 var(--sans);padding:4px 0;color:#282f39;letter-spacing:0}
+.home main .tabs .on{color:#0d38bf;font-weight:700;border-color:#0d38bf}
+body.home main>form{border:1.6px solid #163dbe;box-shadow:none;color:#0f35ac;height:49px;padding-left:14px}
+body.home main>form input{min-height:42px;color:#152036}
+body.home main>form .go{margin:-1px;min-width:83px;border-radius:26px;background:#103fd9;color:white;font:600 16px var(--sans);letter-spacing:0}
+body:not(.home) .brand{letter-spacing:.01em;font:700 18px var(--sans);gap:6px}
+@media(min-width:620px){body.home:before{height:57svh;background-size:min(100%,100svh) 100%;mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent)}body.home main{margin-top:13svh}}
+@media(max-height:650px){body.home main{margin-top:50px}.home main .word{margin-bottom:22px}}
+/* island social */
+body.social{background:#f4f6f9;color:#121821}
+.stream .socialtop{padding:14px 5% 7px;border:0;z-index:5}
+.stream .nowlogo{font-size:27px;letter-spacing:0;color:#075bce}
+.stream .nowlogo svg{width:35px;height:34px}
+.social .socialtop form{padding:0 12px 0 4px;background:#eff1f4;width:59%;height:37px}
+.social .socialtop form input{font-size:15px}
+.switch9{display:flex;gap:40px;border-bottom:1px solid #e6e9ef;padding:0 9%;font-size:17px}
+.switch9 a{padding:13px 0 10px;border-bottom:3px solid transparent}
+.switch9 a[aria-current=true]{color:#075bce;border-color:currentColor;font-weight:600}
+.social .moment{padding:20px 5% 5px calc(5% + 60px)}
+.social .moment .avatar,.social .moment img.avatar{width:46px;height:46px;top:20px}
+.social .moment time{font-size:13px;margin:2px 0 11px}
+.social .moment p{margin:0;line-height:1.6}
+.social .moment .reply{margin-top:12px;padding:7px 9px;background:#f2f4f7;border-radius:4px}
+.social .reply a{color:#1352ab;font-weight:550}
+.social .moment .image9{width:100%;display:block}
+.social .moment .image9 img{max-width:none;aspect-ratio:1.85;width:100%;object-position:right 36%}
+.actions9{display:flex;gap:25px;align-items:center;margin-top:4px}
+.social .moment .actions9 button{display:flex;align-items:center;gap:6px;color:#46505e;font-size:14px;min-height:43px}
+.actions9 button:last-child{margin-left:auto;justify-content:end;min-width:44px}
+.social .moment .actions9 .like[aria-pressed=true]{color:#cd3058}
+.actions9 .like[aria-pressed=true] svg{fill:currentColor}
+.banner9{background:linear-gradient(#0c356638,transparent 55%),url(/sea.png) center/cover;height:clamp(178px,50vw,260px);display:flex;justify-content:space-between;align-items:flex-start;padding:16px 5%;color:white;font-size:23px;font-weight:650}
+.banner9 button{height:40px;width:40px}.banner9 svg{width:24px;height:24px}
+.bio9{padding:0 5% 15px;border-bottom:6px solid #f4f6f8}
+.bio9 .avatar{display:block;width:77px;height:77px;border-radius:15px;border:3px solid white;margin:-38px 0 9px}
+.bio9 button{float:right;background:#0964d8;color:white;border-radius:22px;padding:6px 16px;font-size:14px}
+.bio9 strong{font-size:20px}.bio9 p{margin:4px 0;color:#596577;font-size:14px}
+/* Shen Manor */
+body.estate{color:#141516}
+.estate main article{font-family:var(--serif);line-height:1.55}
+.building{display:block;background-image:url(/manor.png);background-size:303% auto;background-position:.2% 55%;background-repeat:no-repeat;background-color:#f2f4f6}
+.building.walk{background-position:50% 53%}.building.stair{background-position:99.8% 56%}
+.mthumb{float:right;width:100px;height:96px;margin-left:15px}
+.estate .mh{position:relative;display:flex;align-items:center;justify-content:space-between;padding:17px 6%;z-index:3;font:600 21px var(--serif);color:#141516}
+.mh>a{display:flex;align-items:center;gap:12px;letter-spacing:.07em}
+.mh>a svg{width:50px;height:34px}
+.mh>button{width:42px;height:42px;display:grid;place-items:center}
+.mh>button svg{width:25px;height:23px}
+.mm{position:absolute;top:90%;right:6%;background:white;color:#111a23;box-shadow:0 14px 40px #19223520;padding:6px 22px;font:16px var(--serif);min-width:180px}
+.mm a,.mm button{display:block;padding:14px 0;text-align:left;border-bottom:1px solid #eee;width:100%}
+.landing{height:max(490px,calc(100svh - 62px));position:relative;overflow:hidden;background:#102433;color:white}
+.landing .building{position:absolute;inset:0;background-size:max(303%,144svh) auto}
+.landing:after{content:'';position:absolute;inset:0;background:linear-gradient(#08112482,transparent 24%,transparent 56%,#06111092);pointer-events:none}
+.estate .landing .mh,.landing .mh>a:hover,.landing .mh>button:hover,.landing .mcopy a:hover,.landing #slide:hover{color:#fff}
+.landing .mcopy,.landing #slide{position:absolute;bottom:6%;z-index:1}
+.landing .mcopy{left:7%}
+.estate .mcopy h1{font:500 clamp(34px,9.5vw,72px)/1.4 var(--serif);letter-spacing:.03em;margin:0 0 10px;color:white}
+.mcopy a,.exname button{display:inline-block;border-bottom:1px solid;padding:3px 0 8px;font-size:18px}
+.landing #slide{right:5%;font:18px Georgia;min-height:44px;min-width:80px}
+.mduo,.mhours{display:flex;align-items:center;justify-content:space-between;color:#15191f;font:16px var(--serif);border-bottom:1px solid #ddd}
+.mduo a{flex:1;text-align:center;line-height:62px;position:relative}
+.mduo a+a:before{content:"";position:absolute;left:0;top:20px;height:22px;border-left:1px solid #ccc}
+.below,.planner,.exname,.mhours,#work{width:min(88%,740px);margin:auto}
+.below>a,.below>button{display:block;border-bottom:1px solid #ddd;text-align:left;padding:19px 0;font-size:20px;width:100%}
+.estate .exhibit .mh{justify-content:center}
+.exhibit .mh>a{flex-direction:column;gap:2px;letter-spacing:.25em}
+.exhibit .mh>a svg{width:93px;height:47px}
+.exhibit .mh>button{position:absolute;right:5%;top:23px}
+.exhibit .walk{margin:auto;width:min(92%,800px);height:min(135vw,60svh)}
+.estate .exname h1,.estate .planner h1{font:650 clamp(30px,8vw,50px)/1.38 var(--serif);margin:18px 0 8px}
+.mhours{margin-top:20px;border-top:1px solid #888;border-bottom:none;padding:16px 0;font-size:14px}
+.mhours button{min-height:40px}
+.estate #work{text-align:center;padding:30px 0}
+.estate #work p{font-size:15px}
+.plan .stair{height:min(66vw,45vh);background-position:99.8% 56%}
+.planner details{border:none;padding:0;margin:0}
+.planner summary,.planner .mrow,.planner>a{border:none;border-radius:0;background:none;color:#141516;display:flex;align-items:center;gap:17px;width:100%;font:17px/1.6 var(--serif);min-height:52px;padding:10px 0;border-bottom:1px solid #bbc0c5;list-style:none}
+.planner summary::-webkit-details-marker{display:none}
+.planner summary:first-child:after,.planner button.mrow:after,.planner>a:after{content:'→';margin-left:auto;font:25px var(--sans)}
+.planner details[open] summary:after{content:'−'}
+.planner details:first-of-type summary{display:grid;grid-template-columns:auto 1fr;gap:1px;padding-bottom:22px}
+.planner summary span{grid-column:1/-1;font-size:15px}
+.planner summary strong{font:400 clamp(26px,8.4vw,42px) Georgia;white-space:nowrap}
+.planner p,.below p{font:15px/1.85 var(--sans)}
+@media(min-width:760px){.landing .building{background-position:.2% 52%}.landing .mh{padding-top:32px}.landing .mcopy{bottom:10%}.landing #slide{bottom:10%}.plan .stair{max-width:1050px;margin:auto}.estate main article .mduo{width:min(800px,90%);margin:auto}}
+.landing .building.walk{background-position:50% 53%}.landing .building.stair{background-position:99.8% 56%}
+body.wen #wenRoll[hidden],body.wen #photobook[hidden],body.wen #project[hidden]{display:none!important}
+body.wen .mast button[data-wen]{min-height:44px;min-width:52px;padding:0 8px;font:15px var(--sans);text-decoration:none!important;color:#26354a;touch-action:manipulation}
+body.wen .mast button[data-wen][aria-pressed=true]{color:#14578f;background:#edf5fd;box-shadow:inset 0 -2px #14578f}

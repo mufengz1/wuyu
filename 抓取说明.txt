@@ -1,0 +1,10 @@
+《重返雾雨岛》/ 雾里搜索 线上新版 源码镜像
+来源：https://wuyu-mufengz1.keenleopard256.chatgpt.site/
+抓取时间：2026-12-24（直连 Chromium 完整保存 HTML/JS/CSS/图片/音频）
+
+说明：
+1. 入口页：index.html（雾里搜索，主线进度 0/15，数据存 localStorage 键 wuyu11 等）
+2. 内页：journal/index.html（雾雨岛，五日 · 近况）
+3. 两个 HTML 末尾各有 1 段 Cloudflare 自动注入的 /cdn-cgi/challenge-platform/... 脚本，本地运行会 404，可删。
+4. album.js 会调用可选后端接口 /api/portrait（相册来稿功能）；静态站没有该接口，其余功能均为纯前端。
+5. 本地预览：在本目录运行 python -m http.server 8124，访问 http://127.0.0.1:8124/

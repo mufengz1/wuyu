@@ -1,0 +1,56 @@
+.tour24 .wy26 .head26{position:absolute;inset:0 0 auto;color:white;background:linear-gradient(#00172f99,transparent);border:0;padding-block:19px 36px}
+.wy26 .head26>button,.wy26 .head26 button small,.head26 nav button{color:white}
+.wy26 #menu26{top:75%;color:#123856}
+.wy26 .hero26{height:clamp(490px,79svh,930px);overflow:hidden;background:#113552}
+.wy26 .hero26 img{object-position:50% 64%}
+.wy26 .hero26:after{position:absolute;content:"";inset:0;background:linear-gradient(0deg,#001a37a8,transparent 66%);pointer-events:none}
+.wy26 .hero26>div{z-index:1}
+.wy26 .hero26 h1{margin:8px 0;font-size:clamp(41px,6vw,98px)}
+.wy26 .hero26 :is(p,small){color:white}
+.wy26 .hero26 p{margin-bottom:5vh}
+.wy26 .line26{background:#074e9c;color:white;padding:13px 0}
+.wy26 .line26 button:hover,.wy26 .slide26 button:hover{color:white}
+#intro26 img{aspect-ratio:5/4;object-fit:cover}
+#intro26 button{color:#14598b;border-bottom:1px solid}
+.itinerary27{padding:54px 0;border-bottom:1px solid #bccdd8}
+.itinerary27 h2{margin:12px 0 22px}
+.itinerary27 div button{padding:8px 2.6%;border-bottom:2px solid transparent}
+.itinerary27 button[aria-pressed=true]{color:#054b98;border-color:currentColor;font-weight:700}
+.itinerary27 ol{display:flex;flex-wrap:wrap;list-style:none;padding:16px;background:#f1f7fb}
+.itinerary27 li+li:before{content:"→";padding:0 6px;color:#66809a}
+.wy26 #contacts26{background:#102f49;color:white}
+.wy26 #contacts26 :is(h2,p,small,code,button){color:white}
+.wy26 #contacts26 .contactLine{background:transparent}
+.wy26 #contacts26 code{user-select:all}
+body.reading.estate main#app article{max-width:none;padding-top:0;color:#1e2b34;background:#f9faf8}
+.estate27{display:grid;grid-template-columns:57% 43%;align-items:center;background:#f2f4f3}
+.estate27 img{width:100%;height:clamp(420px,73vh,850px);object-fit:cover;display:block}
+.estate27>div{padding:9%}
+.estate27 small,.house27 small{font:12px system-ui;letter-spacing:.18em}
+body.estate .estate27 h1,body.estate .house27 h1{font:500 clamp(30px,3.5vw,62px)/1.35 "Songti SC",serif;letter-spacing:.06em;margin:19px 0}
+.estate27 p,.house27 p{line-height:2;font-size:16px;color:#44525a}
+.estate27 a,.house27>a{display:inline-block;padding:12px 0;margin-right:22px;border-bottom:1px solid;font:15px system-ui}
+.today27,.house27{width:min(88%,900px);margin:36px auto 68px}
+.today27>div:first-child,.today27>a{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #303945;padding:20px 0;gap:16px;font:15px system-ui}
+.today27>a img{width:32%;aspect-ratio:1.25;object-fit:cover}
+.today27>a span{margin-right:auto}
+.today27 em{display:block;font:24px/1.6 serif;margin-top:.4em}
+.floor27{display:grid;grid-template-columns:1fr 2fr;gap:4px;background:#e8edee;padding:20px;margin:18px 0}
+.floor27 a{padding:16px 0;text-align:center;border:1px solid #65737a;background:#fff;font-size:15px}
+.floor27 a:first-child{grid-column:2;grid-row:1/3;display:grid;place-items:center}
+.floor27 a:last-child{grid-column:1/3;background:transparent;border-style:dashed}
+.house27 img{width:100%;height:min(48vh,460px);object-fit:cover}
+@media(max-width:730px){.estate27{display:block}.estate27 img{height:46svh}.estate27>div{padding:26px 6%}.today27{margin-top:15px}.today27>div:first-child{font-size:13px}.wy26 .hero26 img{object-position:center}.wy26 .hero26{height:73svh;min-height:480px}.wy26 .hero26 p{margin-bottom:2vh}}
+body.reading.archive main#app article{display:block;max-width:900px;background:white}
+.archive #app .mast{background:#fff;border-block:4px solid #1c3756;color:#193553}
+.archive #app .mast *{color:inherit}
+.cat27{padding:16px 0 38px;font:15px/1.55 system-ui;color:#203950}
+.cat27 form{display:flex;margin:0 0 15px;width:100%}
+.cat27 input{padding:11px;flex:1;min-width:0;border:1px solid #24496a;font-size:16px;background:white;color:#162b41;border-radius:0}
+.cat27 button{background:none;color:#193752;min-height:44px;border:0;padding:0 12px;border-radius:0;font:inherit;cursor:pointer}
+.cat27 form button{background:#183856;color:white}
+.cat27 button[aria-pressed=true]{border-bottom:3px solid;color:#115c9e}
+.cat27 output{display:block;border-top:1px solid #ccd4da;padding:16px 0;font-size:13px}
+.cat27 section button{display:flex;align-items:center;text-align:left;width:100%;padding:14px 0;border-bottom:1px solid #dce2e6;gap:15px;font:600 17px/1.6 serif}
+.cat27 section :is(img,b){margin:0;width:74px;height:72px;object-fit:cover;display:grid;place-items:center;background:#e7eff5;flex:none}
+.cat27 section span{flex:1}.cat27 small{display:block;color:#536576;font:13px/1.7 system-ui}

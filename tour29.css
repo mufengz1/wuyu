@@ -1,0 +1,101 @@
+#travel29{--sea:#203b60;--night:#142b48;--sun:#f4c35d;font:16px/1.75 system-ui,"PingFang SC",sans-serif;background:white;color:var(--night);text-align:left;letter-spacing:0}
+#travel29 *{box-sizing:border-box}
+#travel29 [hidden]{display:none!important}
+#travel29 .tw{width:min(90%,1160px);margin:auto}
+#travel29 button{border-radius:0;font:inherit;font-size:15px;color:inherit;letter-spacing:0;padding:6px 0;cursor:pointer;box-shadow:none}
+#travel29 button:hover{text-decoration:underline;text-underline-offset:5px}
+#travel29 :is(button,select):focus-visible{outline:3px solid #e99b28;outline-offset:2px}
+#travel29 .topbar,#travel29 .row29,#travel29 nav{display:flex;align-items:center;justify-content:space-between;gap:18px}
+#travel29 .topbar{position:relative;height:94px}
+#travel29 nav{gap:clamp(17px,2.6vw,44px)}
+#travel29 .sign{display:flex;align-items:center;justify-content:center;background:var(--sea);color:white;height:100%;padding:0 28px;gap:12px;font:bold 23px/1.4 system-ui;letter-spacing:.17em}
+#travel29 .sign svg{color:var(--sun)}
+#travel29 .sign small{display:block;font:700 9px/1.5 Arial;letter-spacing:2px}
+#travel29 .sun{font-weight:700;background:var(--sun);color:#162d4b;padding:13px 23px;min-height:51px;border:0}
+#travel29 .sun:hover{background:#ffd174;text-decoration:none}
+#hamb{display:none}
+#drop{z-index:6;position:absolute;top:100%;background:white;width:100%;padding:10px 24px;box-shadow:0 16px 32px #1234}
+#drop button{display:block;width:100%;text-align:left;border-bottom:1px solid #dae1ea}
+#travel29 .headland{color:white;background:linear-gradient(90deg,#08203b10 15%,#061d3888 54%,#0218348f),url(/cape26.png) center 55%/cover}
+#travel29 .headland>.tw{display:flex;align-items:center;justify-content:flex-end;min-height:clamp(510px,63vh,690px);position:relative}
+#travel29 .headland>.tw>div{width:48%;padding:60px 0 76px}
+#travel29 .headland span{position:absolute;bottom:18px;left:0;font-size:12px;text-shadow:0 1px 6px #001a37}
+#travel29 h1,#travel29 h2,#travel29 h3{color:inherit;font-family:inherit;font-weight:750;line-height:1.25;letter-spacing:-.025em;margin:15px 0 24px}
+#travel29 h1{font-size:clamp(43px,4.85vw,76px)}
+#travel29 h2{font-size:clamp(29px,3vw,46px);color:var(--sea)}
+#travel29 h3{font-size:21px;margin:12px 0}
+#travel29 p{font:inherit;color:inherit;margin:10px 0 21px}
+#travel29 .headland p{font-size:19px;line-height:1.6;margin:16px 0 30px}
+#travel29 small{font-size:13px;font-weight:650;letter-spacing:.08em;color:inherit}
+#travel29 #plan,#travel29 .band29{background:var(--sea);color:white}
+#finder{display:grid;grid-template-columns:1.3fr 1fr .85fr auto;gap:18px;align-items:end;padding:30px 0}
+#finder label{font:600 14px/1.6 system-ui;text-align:left;color:white}
+#finder select{display:block;margin:7px 0 0;width:100%;height:51px;padding:0 12px;font:16px system-ui;color:white;background:var(--sea);border:1px solid #9badc6;border-radius:0}
+#travel29 .block{padding-block:clamp(54px,7vw,100px)}
+#travel29 :is(.cards,.tips29,.foot29){display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+#travel29 .cards{margin-top:24px}
+#travel29 .cards article{position:relative;margin:0;border:1px solid #d5dce5;box-shadow:0 3px 7px #1937540b;display:flex;flex-direction:column;max-width:none;padding:0}
+#travel29 .cards img{width:100%;display:block;aspect-ratio:1.38;object-fit:cover}
+#travel29 .cards article>b{position:absolute;top:16px;left:16px;background:white;padding:5px 13px;font-size:13px}
+#travel29 .cards article>div{display:flex;flex-direction:column;align-items:flex-start;padding:24px;flex:1}
+#travel29 .cards p{flex:1;font-size:15px;line-height:1.85;border-bottom:1px solid #dce1e6;padding-bottom:24px}
+#travel29 :is(.cards button,.under,#all29){font-weight:650;border-bottom:1px solid}
+#travel29 .cool{background:#f5f7fb}
+#travel29 .feature,#travel29 .boats29{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center}
+#travel29 .feature>img{display:block;width:100%;aspect-ratio:1.15;object-fit:cover}
+#travel29 .paper29{position:relative}
+#travel29 .paper29 img{display:block;width:100%}
+#travel29 .paper29 button{position:absolute;width:36px;min-height:36px;line-height:20px;border:2px solid white;border-radius:50%;transform:translate(-50%,-50%);background:var(--sea);color:white;font-weight:bold;box-shadow:0 1px 6px #142c4544}
+#travel29 .pins,#travel29 .stamps,#travel29 .ships{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin:12px 0}
+#travel29 .pins button{text-align:left;border-bottom:1px solid #ccd6e1;padding-left:7px}
+#travel29 button[aria-pressed=true],#travel29 .stamps span{background:var(--sun);color:var(--night)}
+#travel29 .stamps span{text-align:center;padding:5px}
+#travel29 #spot29{margin:19px 0;min-height:125px}
+#travel29 :is(#trace,#match29:not(:empty),#route29:not(:empty),#pick29){border-top:3px solid var(--sun);padding:22px 0;margin-top:22px;scroll-margin-top:18px}
+#travel29 table{width:100%;font:15px/1.6 system-ui;font-variant-numeric:tabular-nums;border-collapse:collapse}
+#travel29 :is(td,th){text-align:left;border-bottom:1px solid #bbcadd;padding:11px 5px}
+#travel29 .ships button{border:1px solid #203b60}
+#travel29 output{display:block;font-size:15px;color:#952e23}
+#travel29 .tips29>div{border-top:3px solid var(--sun);padding-top:13px}
+#travel29 .band29{padding:46px 0}
+#travel29 .band29 h2{color:white;margin:0}
+#travel29 #contact{background:var(--night);color:white;padding:45px 0 20px}
+#travel29 .foot29{border-bottom:1px solid #71839b;padding-bottom:30px;margin-bottom:14px}
+#travel29 .foot29 .sign{background:transparent;padding:0;height:55px}
+#travel29 #hostCode{display:inline-block;color:white;background:transparent;font:16px monospace;user-select:all;-webkit-user-select:all}
+@media(max-width:960px){
+#travel29 nav,#travel29 .topCTA{display:none}
+#travel29 #hamb{display:block}
+#travel29 .topbar{height:82px}
+#travel29 .sign{padding:0 19px;font-size:21px}
+#travel29 .cards,#travel29 .foot29{gap:14px}
+#travel29 .cards article>div{padding:16px}
+#finder{grid-template-columns:1fr 1fr}
+}
+@media(max-width:730px){
+#travel29 .headland{background-image:linear-gradient(90deg,#061b35a8,#061b3545),url(/cape26.png);background-position:62% center}
+#travel29 .headland>.tw{min-height:468px}
+#travel29 .headland>.tw>div{width:100%}
+#travel29 h1{font-size:clamp(34px,10.1vw,52px)}
+#travel29 .headland p{font-size:17px}
+#travel29 :is(.cards,.tips29,.foot29,.feature,.boats29),#finder{grid-template-columns:1fr;gap:24px}
+#finder{gap:16px;padding-block:25px}
+#travel29 .row29{align-items:flex-start;flex-direction:column;gap:12px}
+#travel29 .row29 h2{margin-bottom:0}
+#travel29 .cards article>div{padding:22px}
+#travel29 #contact .row29{flex-direction:row;flex-wrap:wrap;gap:6px}
+#travel29 #contact .row29 button{font-size:13px}
+#travel29 .paper29 button{width:32px;min-height:32px;padding:4px}
+}
+#travel29 .sun{width:auto;height:auto;white-space:nowrap}
+#travel29 #finder{background:transparent;border:0;border-radius:0;box-shadow:none;height:auto}
+#travel29 #finder label{display:block}
+#travel29 #match29 .under{margin-right:10px}
+#travel29 #trace{scroll-margin-top:24px}
+#travel29 .group29{border-bottom:1px solid #d0dce4;padding:10px 0;display:flex;gap:8px;align-items:center;justify-content:space-between;font-size:14px}
+#travel29 .group29 button{color:#203b60;font-size:14px;font-weight:650}
+@media(max-width:730px){#travel29 #finder .sun{width:100%}#travel29 .group29{flex-wrap:wrap}}
+#travel29 #batchForm{display:flex;gap:10px;box-shadow:none;border:none;border-radius:0;background:none;padding:0;margin:0 0 8px;height:auto}
+#travel29 #batchForm input{flex:1;width:0;min-width:0;padding:10px 14px;border:1px solid #5a7188;border-radius:0;background:white;font:16px system-ui;color:#172f49}
+#travel29 #pins30{color:#203b60;font-weight:600;line-height:1.7}
+#travel29 #pins30:empty{display:none}

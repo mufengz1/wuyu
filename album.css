@@ -1,0 +1,38 @@
+body.wen #app{width:100%;max-width:none;padding:0;margin:auto;color:#141418}
+.wen .wbar,.wen .wbelow{display:flex;align-items:center;gap:clamp(10px,3vw,46px);padding:0 6%;height:68px;font:14px var(--sans)}
+.wen .wbar b{margin-right:auto;color:#e93622;font:italic bold clamp(22px,3vw,34px) Georgia;letter-spacing:-.07em}
+.wen :is(.wbar,.wbelow,.orbit,.wgrid) button{border:0;background:none;padding:0;color:inherit;font:inherit;cursor:pointer;min-height:44px}
+.wen .wbelow{justify-content:space-between;font-size:13px;background:#f7f7f3}
+.wen .orbit{height:clamp(525px,calc(100svh - 136px),950px);position:relative;overflow:hidden;background:#f7f7f3;isolation:isolate;display:grid;place-items:center}
+.orbitInner{position:absolute;inset:0}
+.wen button.snapshot{position:absolute;width:clamp(120px,min(16vw,26vh),340px);aspect-ratio:1.48;offset-path:ellipse(38% 36% at 50% 51%);offset-rotate:0deg;animation:circleW 100s linear infinite;animation-delay:var(--delay);transform:rotate(var(--tilt));box-shadow:0 11px 18px -8px #18223655;transition:transform .3s}
+.snapshot img,.wgrid img{width:100%;height:100%;object-fit:cover;display:block}
+.wen .snapshot:is(:hover,:focus-visible){transform:scale(1.08);z-index:2}
+.orbitInner:has(.snapshot:is(:hover,:focus-visible)) .snapshot{animation-play-state:paused}
+.s0{--delay:-25s;--tilt:-4deg}.s1{--delay:-37.5s;--tilt:5deg}.s2{--delay:-50s;--tilt:-7deg}.s3{--delay:-62.5s;--tilt:-3deg}.s4{--delay:-75s;--tilt:5deg}.s5{--delay:-87.5s;--tilt:-6deg}.s6{--delay:0s;--tilt:4deg}.s7{--delay:-12.5s;--tilt:3deg}
+@keyframes circleW{from{offset-distance:0%}to{offset-distance:100%}}
+.wordmark{position:relative;text-align:center;pointer-events:none}
+.wordmark small{font:500 13px var(--sans);letter-spacing:.2em}
+.wordmark div{position:relative;font:900 min(8.6vw,13svh)/1.5 var(--sans);letter-spacing:-.07em;-webkit-text-stroke:.025em}
+.wordmark svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-width:7;stroke-linecap:round;fill:none}
+.wen .wordmark button,.wen button.red{margin-top:16px;pointer-events:auto;color:white;background:#18191c;border:0;border-radius:36px;padding:13px 25px;font:15px var(--sans)}
+.wen .wordmark button:hover,.wen button.red:hover{background:#da3829;color:white}
+.wen #project{scroll-margin-top:25px}
+#uploadW,#uploadForm{display:grid;gap:13px;font:15px/1.65 var(--sans);overflow-wrap:anywhere}
+#uploadW .proof{max-height:32svh;width:100%;object-fit:contain;background:#f6f7f9}
+#uploadW input:not([type=checkbox]),#uploadW textarea{display:block;width:100%;border:1px solid #c9d1db;background:white;border-radius:6px;padding:9px;margin-top:5px;font:16px var(--sans);color:#111}
+#uploadW .cons{display:flex;align-items:start;gap:8px;font-size:14px}
+#uploadW input[type=checkbox]{width:19px;height:19px;flex:none}
+#uploadW output{color:#ac311f}#uploadW output:empty{display:none}
+#uploadW button{margin:0}#uploadW button:disabled{opacity:.45}
+.wgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px 10px}
+.wgrid img{aspect-ratio:1.5;height:auto;margin-bottom:6px}
+@media(max-width:680px){
+.wen .wbar{padding:0 4%;gap:13px;font-size:13px;height:60px}
+.wen .wbelow{height:58px}
+.wen .orbit{height:clamp(500px,100svh - 118px,780px)}
+.wen button.snapshot{width:30vw;offset-path:ellipse(47% 39% at 50% 50%)}
+.wordmark div{font-size:12vw}.wordmark small{font-size:11px}.wen .wordmark button{font-size:13px;padding:11px 15px;margin-top:12px}
+}
+@supports not (offset-path:ellipse(38% 36% at 50% 51%)){.orbitInner{display:grid;grid-template-columns:repeat(4,1fr);align-content:space-between;padding:10% 2%;gap:5px}.wen button.snapshot{position:static;width:100%}}
+@media(max-width:680px){.wen button.snapshot{width:27vw}.wordmark div{font-size:11.5vw}}
